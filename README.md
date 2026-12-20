@@ -251,4 +251,4 @@ xcodebuild -project Ampliky.xcodeproj -scheme Ampliky -configuration Debug build
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
